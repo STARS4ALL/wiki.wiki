@@ -1,4 +1,4 @@
-Welcome to the STARS4ALL wiki!
+# Welcome to the STARS4ALL wiki!
 
 **What we will do in STARS4ALL?**
 
