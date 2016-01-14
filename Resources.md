@@ -1,10 +1,10 @@
-A Dropbox folder have been prepared to store all files related with the project. Our philosophy is open access, so all documents store there, will be public. 
+A Dropbox and Google Drive folder have been prepared to store all files related with the project. 
 
 The structure of the folder is:
-* Deliverables. All deliverables sent to the European Commission can be found in this folder. Documents are organized according with its WP.
+* Deliverables. All deliverables sent to the European Commission can be found in this folder. Documents are organized according with their WP.
 * Dissemination. In this folder, all kind of material related with dissemination activities can be found. 
-* 
+* Templates. Templates for deliverables and presentations will be stored in this place.
+* Working meeting. Information about our working meetings can be found here.
 
-It is responsibility of UPM update this repository, so if you want to upload or modify any file, please contact with UPM. The volume of the Dropbox is limited. If you need to store big files, please contact with the coordination partner
+Final versions of deliverables, dissemination material, etc... will be uploaded to [figshare](https://figshare.com). Figshare is an online digital repository where researchers can preserve and share their research outputs, including figures, datasets, images, and videos. 
 
-If you are not member of the consortium, feel free to "spy all our secrets" ;)
