@@ -1,6 +1,6 @@
 A Dropbox and Google Drive folder have been prepared to store all files related with the project. 
 
-The structure of the folder is:
+The structure is:
 * Deliverables. All deliverables sent to the European Commission can be found in this folder. Documents are organized according with their WP.
 * Dissemination. In this folder, all kind of material related with dissemination activities can be found. 
 * Templates. Templates for deliverables and presentations will be stored in this place.
